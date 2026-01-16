@@ -1,0 +1,23 @@
+# Python bytecode (compiled files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables (Sensitive Data)
+.env
+
+# Database files (Local only)
+*.db
+*.sqlite3
+
+# IDE specific files
+.vscode/
+.idea/
+
+# Docker logs
+*.log
